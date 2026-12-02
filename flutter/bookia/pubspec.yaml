@@ -9,12 +9,14 @@ environment:
 dependencies:
   carousel_slider: ^5.1.2
   chili_debug_view: ^1.4.0
+  dartz: ^0.10.1
   dio: ^5.11.1
   flutter:
     sdk: flutter
   flutter_bloc: ^9.1.1
   flutter_svg: ^2.3.0
   gap: ^3.0.1
+  get_it: ^9.3.0
   go_router: ^18.1.1
   lottie: ^3.7.0
   shared_preferences: ^2.5.6

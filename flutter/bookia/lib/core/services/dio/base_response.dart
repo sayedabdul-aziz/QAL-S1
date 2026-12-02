@@ -1,5 +1,5 @@
 class BaseResponse<T> {
-  T? data;
+  dynamic data;
   String? message;
   List<dynamic>? error;
   int? status;
@@ -7,7 +7,7 @@ class BaseResponse<T> {
   BaseResponse({this.data, this.message, this.error, this.status});
 
   factory BaseResponse.fromJson(Map<String, dynamic> json) => BaseResponse(
-    data: json['data'] as T?,
+    data: json['data'] as dynamic,
     message: json['message'] as String?,
     error: json['error'] as List<dynamic>?,
     status: json['status'] as int?,

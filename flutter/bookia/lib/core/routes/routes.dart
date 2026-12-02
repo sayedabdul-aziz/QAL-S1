@@ -1,3 +1,4 @@
+import 'package:bookia/core/di/service_locator.dart';
 import 'package:bookia/core/routes/route_names.dart';
 import 'package:bookia/features/auth/presentation/login_register/cubit/auth_cubit.dart';
 import 'package:bookia/features/auth/presentation/login_register/page/login_screen.dart';
@@ -36,7 +37,7 @@ class Routes {
         path: RouteNames.login,
         name: RouteNames.login,
         builder: (context, state) => BlocProvider(
-          create: (context) => AuthCubit(),
+          create: (context) => getIt<AuthCubit>(),
           child: const LoginScreen(),
         ),
       ),
@@ -44,7 +45,7 @@ class Routes {
         path: RouteNames.register,
         name: RouteNames.register,
         builder: (context, state) => BlocProvider(
-          create: (context) => AuthCubit(),
+          create: (context) => getIt<AuthCubit>(),
           child: const RegisterScreen(),
         ),
       ),
